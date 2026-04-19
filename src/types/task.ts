@@ -1,4 +1,4 @@
-export type TaskStatus = "empty" | "X" | "O";
+export type TaskStatus = "pending" | "done";
 
 export interface Task {
   id: number;

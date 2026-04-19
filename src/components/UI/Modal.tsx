@@ -10,9 +10,9 @@ interface Props {
 const Modal = ({ isOpen, onClose, onSave, initialValue }: Props) => {
   const [value, setValue] = useState(initialValue);
 
-useEffect(() => {
-  setValue(initialValue);
-}, [initialValue]);
+  useEffect(() => {
+    setValue(initialValue);
+  }, [initialValue]);
 
   if (!isOpen) return null;
 
@@ -28,10 +28,7 @@ useEffect(() => {
         />
 
         <div className="flex justify-between">
-          <button
-            onClick={onClose}
-            className="text-gray-400 hover:text-white"
-          >
+          <button onClick={onClose} className="text-gray-400">
             Cancel
           </button>
 
@@ -45,7 +42,6 @@ useEffect(() => {
             Save
           </button>
         </div>
-
       </div>
     </div>
   );
